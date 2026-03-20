@@ -1,0 +1,14 @@
+.pio/
+.vscode/
+*.o
+*.a
+*.d
+.bin
+.elf
+.map
+.project
+.settings
+.cproject
+node_modules/
+.DS_Store
+Thumbs.db
